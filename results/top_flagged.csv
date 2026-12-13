@@ -1,0 +1,61 @@
+model,rank,transaction_id,risk_score,predicted,actual,amount
+QSVM,1,263274,0.9521,Fraud,Fraud,0.77
+QSVM,2,143728,0.9459,Fraud,Fraud,1.0
+QSVM,3,19145,0.9451,Fraud,Legit,89.99
+QSVM,4,42009,0.9436,Fraud,Fraud,112.33
+QSVM,5,83371,0.943,Fraud,Legit,1222.48
+QSVM,6,251477,0.9429,Fraud,Fraud,0.77
+QSVM,7,18150,0.9423,Fraud,Legit,89.99
+QSVM,8,18125,0.9421,Fraud,Legit,89.99
+QSVM,9,17592,0.9412,Fraud,Legit,89.99
+QSVM,10,26286,0.9412,Fraud,Legit,332.07
+QSVM,11,252774,0.9399,Fraud,Fraud,0.77
+QSVM,12,64411,0.9398,Fraud,Fraud,99.99
+QSVM,13,249963,0.9397,Fraud,Fraud,0.77
+QSVM,14,18649,0.9383,Fraud,Legit,1.0
+QSVM,15,224873,0.9352,Fraud,Legit,283.27
+QSVM,16,27738,0.9265,Fraud,Fraud,125.3
+QSVM,17,6717,0.926,Fraud,Fraud,1.0
+QSVM,18,110018,0.925,Fraud,Legit,26.48
+QSVM,19,215121,0.9218,Fraud,Legit,1.0
+QSVM,20,35076,0.9213,Fraud,Legit,30.24
+RBF-SVM,1,153835,1.0,Fraud,Fraud,1.0
+RBF-SVM,2,151008,1.0,Fraud,Fraud,1.0
+RBF-SVM,3,153823,1.0,Fraud,Fraud,2.28
+RBF-SVM,4,154234,1.0,Fraud,Fraud,1.0
+RBF-SVM,5,138706,1.0,Fraud,Legit,305.25
+RBF-SVM,6,151519,1.0,Fraud,Fraud,1.63
+RBF-SVM,7,210510,1.0,Fraud,Legit,328.32
+RBF-SVM,8,270737,1.0,Fraud,Legit,106.78
+RBF-SVM,9,263178,0.9999,Fraud,Legit,5.9
+RBF-SVM,10,11343,0.9998,Fraud,Fraud,1.0
+RBF-SVM,11,49259,0.9997,Fraud,Legit,1.98
+RBF-SVM,12,52738,0.9997,Fraud,Legit,1.98
+RBF-SVM,13,68830,0.9996,Fraud,Legit,1.98
+RBF-SVM,14,150663,0.999,Fraud,Fraud,316.06
+RBF-SVM,15,65621,0.9989,Fraud,Legit,933.9
+RBF-SVM,16,43428,0.9983,Fraud,Fraud,364.19
+RBF-SVM,17,150665,0.9981,Fraud,Fraud,209.65
+RBF-SVM,18,150647,0.9979,Fraud,Fraud,8.54
+RBF-SVM,19,128606,0.9974,Fraud,Legit,1.5
+RBF-SVM,20,100379,0.9974,Fraud,Legit,59.0
+Random Forest,1,224765,0.5,Fraud,Legit,83.62
+Random Forest,2,241445,0.5,Fraud,Fraud,10.7
+Random Forest,3,32933,0.5,Fraud,Legit,50.77
+Random Forest,4,192638,0.5,Fraud,Legit,2.0
+Random Forest,5,70800,0.5,Fraud,Legit,11.99
+Random Forest,6,90494,0.5,Fraud,Legit,20.0
+Random Forest,7,43530,0.5,Fraud,Legit,1.0
+Random Forest,8,15539,0.5,Fraud,Fraud,99.99
+Random Forest,9,35076,0.5,Fraud,Legit,30.24
+Random Forest,10,141257,0.5,Fraud,Fraud,0.0
+Random Forest,11,6338,0.5,Fraud,Fraud,1.0
+Random Forest,12,150665,0.5,Fraud,Fraud,209.65
+Random Forest,13,140179,0.5,Fraud,Legit,187.9
+Random Forest,14,251878,0.5,Fraud,Legit,1.0
+Random Forest,15,204064,0.5,Fraud,Fraud,345.0
+Random Forest,16,143333,0.5,Fraud,Fraud,0.0
+Random Forest,17,247033,0.5,Fraud,Legit,1.98
+Random Forest,18,14211,0.5,Fraud,Fraud,99.99
+Random Forest,19,42009,0.5,Fraud,Fraud,112.33
+Random Forest,20,150663,0.5,Fraud,Fraud,316.06

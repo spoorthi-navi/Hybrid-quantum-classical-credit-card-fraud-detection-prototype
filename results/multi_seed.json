@@ -1,0 +1,79 @@
+{
+  "data_source": "real (creditcard.csv)",
+  "n_seeds": 3,
+  "n_qubits": 4,
+  "summary": [
+    {
+      "reduction": "pca",
+      "model": "QSVM",
+      "precision_mean": 0.4190397654231775,
+      "precision_std": 0.2198949512130152,
+      "recall_mean": 0.41441441441441446,
+      "recall_std": 0.1903386360251946,
+      "f1_mean": 0.34355025373543463,
+      "f1_std": 0.12429487566214144,
+      "pr_auc_mean": 0.30644755727280676,
+      "pr_auc_std": 0.20016064441134446
+    },
+    {
+      "reduction": "pca",
+      "model": "RBF-SVM",
+      "precision_mean": 0.5854070660522274,
+      "precision_std": 0.37888151974192386,
+      "recall_mean": 0.39639639639639634,
+      "recall_std": 0.19445169093828268,
+      "f1_mean": 0.4563576491806602,
+      "f1_std": 0.2750942873283134,
+      "pr_auc_mean": 0.4929654646776551,
+      "pr_auc_std": 0.326490848792505
+    },
+    {
+      "reduction": "pca",
+      "model": "Random Forest",
+      "precision_mean": 0.7373299003733788,
+      "precision_std": 0.09925179289788832,
+      "recall_mean": 0.5653153153153153,
+      "recall_std": 0.13740584723125807,
+      "f1_mean": 0.637596214173132,
+      "f1_std": 0.126777158406054,
+      "pr_auc_mean": 0.544505837830322,
+      "pr_auc_std": 0.14657861233859398
+    },
+    {
+      "reduction": "select",
+      "model": "QSVM",
+      "precision_mean": 0.3719220250267182,
+      "precision_std": 0.2797919204127128,
+      "recall_mean": 0.48423423423423423,
+      "recall_std": 0.25265412004288573,
+      "f1_mean": 0.3158734877073326,
+      "f1_std": 0.13932404955222794,
+      "pr_auc_mean": 0.29389574739525154,
+      "pr_auc_std": 0.2325164547287578
+    },
+    {
+      "reduction": "select",
+      "model": "RBF-SVM",
+      "precision_mean": 0.7870469399881165,
+      "precision_std": 0.053613871092218254,
+      "recall_mean": 0.5270270270270271,
+      "recall_std": 0.0689056691026052,
+      "f1_mean": 0.6296717126348826,
+      "f1_std": 0.06327484686816413,
+      "pr_auc_mean": 0.736455946954434,
+      "pr_auc_std": 0.042507714064205344
+    },
+    {
+      "reduction": "select",
+      "model": "Random Forest",
+      "precision_mean": 0.848272458662069,
+      "precision_std": 0.04035627003957475,
+      "recall_mean": 0.75,
+      "recall_std": 0.034452834551302575,
+      "f1_mean": 0.7947105165567706,
+      "f1_std": 0.015437077050150615,
+      "pr_auc_mean": 0.7257104306806271,
+      "pr_auc_std": 0.03461830046347254
+    }
+  ]
+}

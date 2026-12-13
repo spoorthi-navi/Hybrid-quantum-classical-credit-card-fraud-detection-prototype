@@ -1,0 +1,11 @@
+qiskit
+qiskit-aer
+qiskit-machine-learning
+scikit-learn
+imbalanced-learn
+pandas
+numpy
+matplotlib
+seaborn
+pylatexenc
+streamlit
